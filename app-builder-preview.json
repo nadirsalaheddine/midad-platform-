@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "مِـداد | منصة الخرائط الذهنية والتلخيص الذكي",
+      "hasCanvas": false,
+      "bodyTextLen": 936,
+      "bodyTextHash": "1e4ce418ae946732b8d30fa6ea525126981ab72c64e6904abfe76cdbfaa8ad5c",
+      "bodyTextPrefix": "مِـداد حيث تتحول دروسك إلى خرائط ذهنية نابضة بالحياة والتركيز ✨\ud83c",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "مِـداد | منصة الخرائط الذهنية والتلخيص الذكي",
+      "hasCanvas": false,
+      "bodyTextLen": 930,
+      "bodyTextHash": "5bde43a8379a0ae3adc1da6430bcf58dac72f87c117a746c5e4912455fe4e942",
+      "bodyTextPrefix": "مِـداد حيث تتحول دروسك إلى خرائط ذهنية نابضة بالحياة والتركيز ✨\ud83c",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
